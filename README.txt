@@ -1,16 +1,24 @@
 Reflex — Real-Time Local Computer Intelligence
 
-Windows x64   /   v0.4.0
+Windows x64   /   v0.5.0
 
 Get the portable ZIP under Assets
 https://github.com/Brewrist/Reflex-Releases/releases/latest
 
 Direct download
-https://github.com/Brewrist/Reflex-Releases/releases/download/v0.4.0/Reflex-v0.4.0-Windows-x64.zip
+https://github.com/Brewrist/Reflex-Releases/releases/download/v0.5.0/Reflex-v0.5.0-Windows-x64.zip
 
 Extract the entire archive and run Reflex.exe. The included Playground.exe
 is a temporary practice window. Preview first is on by default. Press F8 to stop.
 The ZIP includes setup instructions in README.txt and license notices.
+
+Say "minimize all windows" and "restore my windows" without choosing
+a window. Unchecking Preview first lets these direct commands run
+immediately. For a longer task, ask Reflex to open two installed apps
+and arrange them side by side. Review the steps and choose Run plan.
+With a compatible local model, plans can also create text files and
+Excel workbooks, then bundle the new files into a ZIP. Documents may
+sync through an existing cloud provider. Review model-generated content.
 
 Choose Apps to browse eligible applications on this PC. Try "open"
 followed by an app name, then "close it". Confirm each close. Exact
